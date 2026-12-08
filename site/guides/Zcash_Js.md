@@ -2,7 +2,7 @@
 
 **zcash.js** (`@zcashlabs/zcash.js`) is an experimental TypeScript/JavaScript SDK released by Zcash Labs on 26 October 2026. It lets developers build wallets, light clients, dashboards, and applications that interact with the Zcash network from Node.js and the browser.
 
-> **Status**: Experimental (v0.1.1). Persistent Node wallets currently require Linux + `flock`. Complete live-browser send/receive and historical wallet-database migration are not yet fully qualified. Always check the official documentation before production use.
+> **Status**: Experimental (v0.1.3, published to npm on 25 November 2026). Do not use 0.1.1: it predates NU7, which activated on Mainnet at block 3,543,405 on 6 November 2026, and NU7 signing and activation schedules only arrived in [0.1.2](https://github.com/zcashlabs/zcashjs/releases/tag/v0.1.2), which was never published to npm, so 0.1.3 is the first npm release that has them. Persistent Node wallets currently require Linux + `flock`. Complete live-browser send/receive and historical wallet-database migration are not yet fully qualified. Always check the official documentation before production use.
 
 ## What the SDK Provides
 
@@ -17,7 +17,7 @@
 Use **Node.js 22.23.4** (the version pinned by the package).
 
 ```bash
-npm install @zcashlabs/zcash.js@0.1.1
+npm install @zcashlabs/zcash.js@0.1.3
 ```
 
 - Prefer TypeScript with ESM (`"type": "module"` in `package.json`).
@@ -65,7 +65,7 @@ try {
 | Browser         | `{ kind: 'browser-opfs', name: 'my-wallet' }`       |
 | Disposable      | `{ kind: 'memory' }`                                |
 
-**Important defaults** (as of v0.1.1):
+**Important defaults** (as of v0.1.3):
 
 - Spending and change are Ironwood-only by default
 - Fee rule: ZIP-317
@@ -97,7 +97,7 @@ Additional limitations:
 
 - Persistent Node storage is currently Linux-only
 - No managed secret vault, remote proving service, or hardware-signer integration yet
-- Storage is **not** advertised as encrypted at rest
+- Node filesystem storage can be [encrypted at rest](https://zcashlabs.github.io/zcashjs/api/wallet-runtime.html#encrypt-storage-at-rest) since 0.1.3 by passing a 32-byte `encryptionKey`; browser (OPFS) and memory storage are **not** encrypted
 - Do not open the same wallet storage from multiple processes or browser tabs concurrently
 - Always close the wallet cleanly with `await wallet.close()`
 
@@ -119,4 +119,4 @@ Additional limitations:
 
 ---
 
-*This guide is based on `@zcashlabs/zcash.js@0.1.1` (October 2026). The SDK is under active development — always prefer the official documentation for the latest API and limitations.*
+*This guide is based on `@zcashlabs/zcash.js@0.1.3` (November 2026). The SDK is under active development — always prefer the official documentation for the latest API and limitations.*
