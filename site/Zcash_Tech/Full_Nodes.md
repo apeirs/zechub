@@ -56,6 +56,8 @@ zcashd exposes a set of API's via its RPC interface. These API's provide functio
 
 #### Start up a Node (Linux)
 
+> **Historical steps, kept for reference.** Every unmodified zcashd build, including the last release `v6.20.0`, stops at or before block height 3417100 and refuses to restart, so these steps no longer produce a working node. To run a node today, use [Zebra](/zcash-tech/zebra-full-node) or [Zakura](/zcash-tech/zakura-node).
+
 - Install Dependencies
 
       sudo apt update
@@ -65,13 +67,13 @@ zcashd exposes a set of API's via its RPC interface. These API's provide functio
       autoconf libtool ncurses-dev unzip git python3 python3-zmq \
       zlib1g-dev curl bsdmainutils automake libtinfo5
 
-- Clone latest release, checkout, setup and build:
+- Clone the last release (`v6.20.0`), checkout, setup and build:
 
       git clone https://github.com/zcash/zcash.git
 
       cd zcash/
 
-      git checkout v5.4.1
+      git checkout v6.20.0
       ./zcutil/fetch-params.sh
       ./zcutil/clean.sh
       ./zcutil/build.sh -j$(nproc)
