@@ -19,11 +19,9 @@ Sizler için iyi bir prompt oluşturmaya yardımcı olması için her zaman sohb
 - [Anthropic's Claude](https://claude.ai/) - kayıt olmak için VPN gerekebilir (yalnızca ABD)
 - [ChatGPT 3.5](https://chat.openai.com/) - telefon numarası istiyor
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - günlük prompt sayısı sınırlı
-- [Llama 2 - 70B](https://www.llama2.ai/) - web sitesinde ücretsiz
 
 ### Ücretli araçlar:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - GPT-3.5 ve GPT-4 için ZEC / 2Zs ile prompt başına sent ödeyin
 - [Chat GPT-4](https://chat.openai.com/auth/login) - aylık 20 ABD doları.
 
 ## Görsel üretimi
@@ -62,7 +60,7 @@ buradaki [görselleri](https://www.midjourney.com/app/rank-pairs/) çok sayıda 
 
 ### Video/ses çeviri araçları:
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) video çevirisi, dublaj ve dudak senkronizasyonu aracı
+- [HeyGen Labs](https://www.heygen.com/translate) video çevirisi, dublaj ve dudak senkronizasyonu aracı
 - [X üzerinde Ezdubs Bot](https://twitter.com/ezdubs_bot) video çevirisi, dublaj ve dudak senkronizasyonu aracı
 
 ## Ses araçları

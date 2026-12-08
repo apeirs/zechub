@@ -19,11 +19,9 @@
 - [Anthropic의 Claude](https://claude.ai/) - 가입하려면 VPN이 필요할 수 있습니다(미국에서만 가능).
 - [ChatGPT 3.5](https://chat.openai.com/) - 전화번호를 요구합니다.
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - 하루에 사용할 수 있는 프롬프트 수가 제한됩니다.
-- [Llama 2 - 70B](https://www.llama2.ai/) - 웹사이트에서 무료로 이용할 수 있습니다.
 
 ### 유료 도구:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - ZEC / 2Zs로 결제하면 GPT-3.5는 프롬프트당 몇 센트, GPT-4도 이용할 수 있습니다.
 - [Chat GPT-4](https://chat.openai.com/auth/login) - 월 $20입니다.
 
 ## 이미지 생성
@@ -62,7 +60,7 @@ X, Google, Discord, Telegram 계정으로 로그인할 수 있습니다.
 
 ### 동영상/오디오 번역 도구:
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) 동영상 번역, 더빙 및 립싱크 도구
+- [HeyGen Labs](https://www.heygen.com/translate) 동영상 번역, 더빙 및 립싱크 도구
 - [Ezdubs Bot on X](https://twitter.com/ezdubs_bot) 동영상 번역, 더빙 및 립싱크 도구
 
 ## 오디오 도구

@@ -19,11 +19,9 @@ Wòate ŋu abia Chatbot ƒe kpeɖeŋu amewo ɣesiaɣi be woakpe ɖe wò ŋu nàw
 - [Anthropic ƒe Claude](https://claude.ai/) - Ɛɖe ŋu hiã be nàzã VPN be nàŋlɔ ɖe eme (US ko)
 - [ChatGPT 3.5](https://chat.openai.com/) - Ɛbia telefon ƒe xexlẽme
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - Prompt siwo nàte ŋu azã le gbe ɖeka me la me xɔseɖoƒe le eme
-- [Llama 2 - 70B](https://www.llama2.ai/) - Fefe le website dzi
 
 ### Dɔwɔnu siwo wòaxe gadzra ɖo:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - Xe fe kple ZEC / 2Zs na GPT-3.5 kple GPT-4 sent/prompt
 - [Chat GPT-4](https://chat.openai.com/auth/login) - $20/ɣleti.
 
 ## Nɔnɔmetata dzadzra
@@ -62,7 +60,7 @@ Wòate ŋu axɔ dzadzra fefe 100 alo nenema to nɔnɔmetata bubu geɖe ƒe ratin
 
 ### Video/audio gɔmeɖeɖe ƒe dɔwɔnuwo:
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) video gɔmeɖeɖe, gbeɖeɖe kple lip ƒe sɔsɔ dɔwɔnu
+- [HeyGen Labs](https://www.heygen.com/translate) video gɔmeɖeɖe, gbeɖeɖe kple lip ƒe sɔsɔ dɔwɔnu
 - [Ezdubs Bot le X](https://twitter.com/ezdubs_bot) video gɔmeɖeɖe, gbeɖeɖe kple lip ƒe sɔsɔ dɔwɔnu
 
 ## Audio ƒe nuwo

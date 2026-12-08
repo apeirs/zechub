@@ -19,11 +19,9 @@ Ide prompt kacha mma nwere usoro mmụta. Ọ ga-ekwe omume ịmụta ihe ndị 
 - [Claude nke Anthropic](https://claude.ai/) - ị nwere ike ịchọ VPN iji debanye aha (naanị US)
 - [ChatGPT 3.5](https://chat.openai.com/) - na-arịọ nọmba ekwentị
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - prompt a na-ekwe kwa ụbọchị dị ole na ole
-- [Llama 2 - 70B](https://www.llama2.ai/) - efu na weebụsaịtị
 
 ### Ngwá ọrụ akwụ ụgwọ:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - Jiri ZEC kwụọ ụgwọ / 2Zs maka GPT-3.5 na GPT-4 cents/prompt
 - [Chat GPT-4](https://chat.openai.com/auth/login) - $20/ọnwa.
 
 ## Ịmepụta Onyonyo
@@ -62,7 +60,7 @@ jiri X, Google, Discord, Telegram banye
 
 ### Ngwá ọrụ ntụgharị asụsụ vidio/ọdụyo:
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) ngwá ọrụ ntụgharị asụsụ vidio, ntinye olu na imekọ egbugbere ọnụ
+- [HeyGen Labs](https://www.heygen.com/translate) ngwá ọrụ ntụgharị asụsụ vidio, ntinye olu na imekọ egbugbere ọnụ
 - [Ezdubs Bot na X](https://twitter.com/ezdubs_bot) ngwá ọrụ ntụgharị asụsụ vidio, ntinye olu na imekọ egbugbere ọnụ
 
 ## Ihe gbasara Ọdịyo

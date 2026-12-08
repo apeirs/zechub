@@ -19,11 +19,9 @@ Kullum kuna iya tambayar mataimakan Chatbot su taimaka muku ƙirƙirar umarni ma
 - [Claude na Anthropic](https://claude.ai/) - Wataƙila kuna buƙatar VPN domin yin rajista (Amurka kawai)
 - [ChatGPT 3.5](https://chat.openai.com/) - Yana neman lambar waya
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - Yana da iyakar adadin umarnin da za a iya yi a rana
-- [Llama 2 - 70B](https://www.llama2.ai/) - Kyauta a gidan yanar gizo
 
 ### Kayan aikin software na biya:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - Ku biya da ZEC / 2Zs domin GPT-3.5 da kuma GPT-4 cents ga kowane umarni
 - [Chat GPT-4](https://chat.openai.com/auth/login) - $20 a wata.
 
 ## Ƙirƙirar hotuna
@@ -62,7 +60,7 @@ za ku iya samun kusan hotuna 100 kyauta ta hanyar kimanta na wasu da yawa [hotun
 
 ### Kayan aikin software na fassara bidiyo/sauti:
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) kayan aikin fassara bidiyo, sanya murya da daidaita motsin leɓe
+- [HeyGen Labs](https://www.heygen.com/translate) kayan aikin fassara bidiyo, sanya murya da daidaita motsin leɓe
 - [Ezdubs Bot a kan X](https://twitter.com/ezdubs_bot) kayan aikin fassara bidiyo, sanya murya da daidaita motsin leɓe
 
 ## Abubuwan da suka shafi sauti

@@ -19,11 +19,9 @@
 - [Claude من Anthropic](https://claude.ai/) - قد تحتاج إلى VPN للتسجيل (الولايات المتحدة فقط)
 - [ChatGPT 3.5](https://chat.openai.com/) - يطلب رقم هاتف
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - عدد محدود من الموجّهات يوميًا
-- [Llama 2 - 70B](https://www.llama2.ai/) - مجاني على الموقع
 
 ### الأدوات المدفوعة:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - ادفع بـ ZEC / 2Zs مقابل GPT-3.5 وـ GPT-4 بالسنتات لكل موجّه
 - [Chat GPT-4](https://chat.openai.com/auth/login) - $20 شهريًا.
 
 ## توليد الصور
@@ -62,7 +60,7 @@
 
 ### أدوات ترجمة الفيديو/الصوت:
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) أداة لترجمة الفيديو ودبلجته ومزامنة حركة الشفاه
+- [HeyGen Labs](https://www.heygen.com/translate) أداة لترجمة الفيديو ودبلجته ومزامنة حركة الشفاه
 - [بوت Ezdubs على X](https://twitter.com/ezdubs_bot) أداة لترجمة الفيديو ودبلجته ومزامنة حركة الشفاه
 
 ## أمور صوتية

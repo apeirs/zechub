@@ -19,11 +19,9 @@ O le ma beere lọwọ awọn oluranlọwọ Chatbot nigbagbogbo lati ṣe iranl
 - [Claude ti Anthropic](https://claude.ai/) - le nilo VPN lati forukọsilẹ (US nikan)
 - [ChatGPT 3.5](https://chat.openai.com/) - beere fun nọmba foonu
 - [Ìfọ̀rọ̀wérọ̀ Bing (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - awọn igbesẹ to lopin fun ọjọ kan
-- [Llama 2 - 70B](https://www.llama2.ai/) - ọfẹ lori oju opo wẹẹbu
 
 ### Awọn irinṣẹ isanwo:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - Sanwo pẹlu ZEC / 2Z fun GPT-3.5 ati GPT-4 senti/ibere
 - [Ìbánisọ̀rọ̀ GPT-4](https://chat.openai.com/auth/login) - $20/osù.
 
 ## Ṣiṣẹda aworan
@@ -62,7 +60,7 @@ le gba nipa awọn iran ọfẹ 100 nipa idiyele ọpọlọpọ awọn miiran [
 
 ### Àwọn irinṣẹ́ ìtumọ̀ fídíò/ohùn:
 
-- [Àwọn Ilé Ìwádìí HeyGen](https://labs.heygen.com/guest/video-translate) irinṣẹ́ ìtúmọ̀ fídíò àti ìṣiṣẹ́ ìfọwọ́sowọ́pọ̀ ètè
+- [Àwọn Ilé Ìwádìí HeyGen](https://www.heygen.com/translate) irinṣẹ́ ìtúmọ̀ fídíò àti ìṣiṣẹ́ ìfọwọ́sowọ́pọ̀ ètè
 - [Ezdubs Bot lórí X](https://twitter.com/ezdubs_bot) irinṣẹ́ ìtúmọ̀ fídíò àti ìṣiṣẹ́ ìfọwọ́sowọ́pọ̀ ètè
 
 ## Àwọn ohun èlò ohùn

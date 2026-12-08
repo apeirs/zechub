@@ -19,11 +19,9 @@
 - [Anthropic 的 Claude](https://claude.ai/) - 注册可能需要 VPN（仅限美国）
 - [ChatGPT 3.5](https://chat.openai.com/) - 需要提供电话号码
 - [Bing Chat（GPT4）](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - 每日提示词数量有限
-- [Llama 2 - 70B](https://www.llama2.ai/) - 网站上免费
 
 ### 付费工具：
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - 使用 ZEC 支付 / GPT-3.5 和 GPT-4 每个提示词 2Zs 美分
 - [Chat GPT-4](https://chat.openai.com/auth/login) - $20/月。
 
 ## 图像生成
@@ -62,7 +60,7 @@
 
 ### 视频/音频翻译工具：
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) 视频翻译、配音和口型同步工具
+- [HeyGen Labs](https://www.heygen.com/translate) 视频翻译、配音和口型同步工具
 - [X 上的 Ezdubs 机器人](https://twitter.com/ezdubs_bot) 视频翻译、配音和口型同步工具
 
 ## 音频相关

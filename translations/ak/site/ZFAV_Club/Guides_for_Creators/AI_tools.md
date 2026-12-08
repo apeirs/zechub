@@ -19,11 +19,9 @@ Wubetumi abisa Chatbot aboafo bere nyinaa sɛ wɔmmoa mma wɔmfa nkɔmmɔ pa mma
 - [Anthropic’s Claude na ɔkyerɛwee](https://claude.ai/) - betumi ahia VPN na woakyerɛw wo din (US nkutoo)
 - [NkɔmmɔbɔGPT 3.5](https://chat.openai.com/) - bisa telefon nɔma
 - [Bing Nkɔmmɔbɔ (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - a woahyehye no anohyeto da biara
-- [Llama 2 - 70B na ɛwɔ hɔ](https://www.llama2.ai/) - a wontua hwee wo wɛbsaet so
 
 ### Nnwinnade a wotua ho ka:
 
-- [Free2Z Nkɔmmɔbɔ2Z](https://free2z.com/ai) - tua ZEC / 2Zs ma GPT-3.5 ne GPT-4 cents/prompt
 - [Nkɔmmɔbɔ GPT-4](https://chat.openai.com/auth/login) - $20/ɔsram biara.
 
 ## Mfonini a wɔde yɛ adwuma
@@ -62,7 +60,7 @@ betumi anya awo ntoatoaso a wɔde wɔn ho bɛyɛ 100 denam afoforo pii a wɔde b
 
 ### Video/adio nkyerɛase nnwinnade:
 
-- [HeyGen Labs na ɔkyerɛwee](https://labs.heygen.com/guest/video-translate) video nkyerɛase dubbing ne anofafa syncing adwinnade
+- [HeyGen Labs na ɔkyerɛwee](https://www.heygen.com/translate) video nkyerɛase dubbing ne anofafa syncing adwinnade
 - [Ezdubs Bot wɔ X so](https://twitter.com/ezdubs_bot) video nkyerɛase dubbing ne anofafa syncing adwinnade
 
 ## Nneɛma a wɔde tie asɛm

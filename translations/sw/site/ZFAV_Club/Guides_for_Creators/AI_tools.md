@@ -19,11 +19,9 @@ Unaweza daima kuwaomba wasaidizi wa Chatbot wakusaidie kutengeneza promti nzuri 
 - [Claude ya Anthropic](https://claude.ai/) - huenda ukahitaji VPN ili kujisajili (Marekani pekee)
 - [ChatGPT 3.5](https://chat.openai.com/) - inahitaji nambari ya simu
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - promti chache kwa siku
-- [Llama 2 - 70B](https://www.llama2.ai/) - bure kwenye tovuti
 
 ### Vifaa vya kulipia:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - Lipa kwa ZEC / 2Zs kwa senti za GPT-3.5 na GPT-4 kwa kila promti
 - [Chat GPT-4](https://chat.openai.com/auth/login) - $20/mwezi.
 
 ## Kuzalisha picha
@@ -62,7 +60,7 @@ unaweza kupata takribani vizazi 100 vya bure kwa kukadiria sana picha za wengine
 
 ### Vifaa vya kutafsiri video/sauti:
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) kifaa cha kutafsiri video, kuweka sauti mbadala na kusawazisha midomo
+- [HeyGen Labs](https://www.heygen.com/translate) kifaa cha kutafsiri video, kuweka sauti mbadala na kusawazisha midomo
 - [Ezdubs Bot kwenye X](https://twitter.com/ezdubs_bot) kifaa cha kutafsiri video, kuweka sauti mbadala na kusawazisha midomo
 
 ## Mambo ya sauti

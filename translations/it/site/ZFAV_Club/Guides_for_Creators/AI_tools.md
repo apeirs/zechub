@@ -19,11 +19,9 @@ Puoi sempre chiedere agli assistenti chatbot di aiutarti a generare un buon prom
 - [Claude di Anthropic](https://claude.ai/) - potrebbe servire una VPN per registrarsi (solo USA)
 - [ChatGPT 3.5](https://chat.openai.com/) - richiede un numero di telefono
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - prompt limitati al giorno
-- [Llama 2 - 70B](https://www.llama2.ai/) - gratuito sul sito web
 
 ### Strumenti a pagamento:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - Paga con ZEC / 2Z per GPT-3.5 e GPT-4 centesimi/prompt
 - [Chat GPT-4](https://chat.openai.com/auth/login) - 20 $/mese.
 
 ## Generazione di immagini
@@ -62,7 +60,7 @@ puoi ottenere circa 100 generazioni gratuite valutando molte immagini di altri [
 
 ### Strumenti di traduzione video/audio:
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) strumento di traduzione, doppiaggio e sincronizzazione labiale dei video
+- [HeyGen Labs](https://www.heygen.com/translate) strumento di traduzione, doppiaggio e sincronizzazione labiale dei video
 - [Ezdubs Bot su X](https://twitter.com/ezdubs_bot) strumento di traduzione, doppiaggio e sincronizzazione labiale dei video
 
 ## Roba audio

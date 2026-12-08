@@ -19,11 +19,9 @@ Vous pouvez toujours demander aux assistants conversationnels de vous aider à r
 - [Claude d'Anthropic](https://claude.ai/) - un VPN peut être nécessaire pour s'inscrire (États-Unis uniquement)
 - [ChatGPT 3.5](https://chat.openai.com/) - demande un numéro de téléphone
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - nombre de prompts limité par jour
-- [Llama 2 - 70B](https://www.llama2.ai/) - gratuit sur le site web
 
 ### Outils payants :
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - Payez en ZEC / 2Zs pour GPT-3.5 et GPT-4, quelques centimes par prompt
 - [Chat GPT-4](https://chat.openai.com/auth/login) - 20 $/mois.
 
 ## Génération d'images
@@ -62,7 +60,7 @@ vous pouvez obtenir environ 100 générations gratuites en notant de nombreuses 
 
 ### Outils de traduction vidéo/audio :
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) outil de traduction vidéo, de doublage et de synchronisation labiale
+- [HeyGen Labs](https://www.heygen.com/translate) outil de traduction vidéo, de doublage et de synchronisation labiale
 - [Bot Ezdubs sur X](https://twitter.com/ezdubs_bot) outil de traduction vidéo, de doublage et de synchronisation labiale
 
 ## Audio

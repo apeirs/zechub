@@ -19,11 +19,9 @@
 - [Anthropic's Claude](https://claude.ai/) - μπορεί να χρειαστείς VPN για εγγραφή (μόνο ΗΠΑ)
 - [ChatGPT 3.5](https://chat.openai.com/) - ζητά αριθμό τηλεφώνου
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - περιορισμένα prompts ανά ημέρα
-- [Llama 2 - 70B](https://www.llama2.ai/) - δωρεάν στον ιστότοπο
 
 ### Επί πληρωμή εργαλεία:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - Πλήρωσε με ZEC / 2Zs για GPT-3.5 και GPT-4 λεπτά/prompt
 - [Chat GPT-4](https://chat.openai.com/auth/login) - $20/μήνα.
 
 ## Δημιουργία εικόνας
@@ -62,7 +60,7 @@
 
 ### Εργαλεία μετάφρασης βίντεο/ήχου:
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) εργαλείο μετάφρασης βίντεο, μεταγλώττισης και συγχρονισμού χειλιών
+- [HeyGen Labs](https://www.heygen.com/translate) εργαλείο μετάφρασης βίντεο, μεταγλώττισης και συγχρονισμού χειλιών
 - [Ezdubs Bot στο X](https://twitter.com/ezdubs_bot) εργαλείο μετάφρασης βίντεο, μεταγλώττισης και συγχρονισμού χειλιών
 
 ## Σχετικά με τον ήχο

@@ -19,11 +19,9 @@ Kamu selalu bisa meminta bantuan asisten Chatbot untuk membantu membuat prompt y
 - [Claude dari Anthropic](https://claude.ai/) - mungkin memerlukan VPN untuk mendaftar (hanya di AS)
 - [ChatGPT 3.5](https://chat.openai.com/) - meminta nomor telepon
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - jumlah prompt terbatas per hari
-- [Llama 2 - 70B](https://www.llama2.ai/) - gratis di situs web
 
 ### Alat berbayar:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - Bayar dengan ZEC / 2Zs untuk GPT-3.5 dan GPT-4 sen/prompt
 - [Chat GPT-4](https://chat.openai.com/auth/login) - $20/bulan.
 
 ## Pembuatan gambar
@@ -62,7 +60,7 @@ bisa mendapatkan sekitar 100 generasi gratis dengan memberi rating pada banyak [
 
 ### Alat penerjemahan video/audio:
 
-- Alat sulih suara (dubbing) dan sinkronisasi bibir untuk penerjemahan video dari [HeyGen Labs](https://labs.heygen.com/guest/video-translate)
+- Alat sulih suara (dubbing) dan sinkronisasi bibir untuk penerjemahan video dari [HeyGen Labs](https://www.heygen.com/translate)
 - Alat sulih suara (dubbing) dan sinkronisasi bibir untuk penerjemahan video dari [Ezdubs Bot on X](https://twitter.com/ezdubs_bot)
 
 ## Konten audio

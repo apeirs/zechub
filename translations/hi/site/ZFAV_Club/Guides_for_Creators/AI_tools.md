@@ -19,11 +19,9 @@
 - [Anthropic's Claude](https://claude.ai/) - रजिस्टर करने के लिए VPN की ज़रूरत पड़ सकती है (केवल अमेरिका)
 - [ChatGPT 3.5](https://chat.openai.com/) - फ़ोन नंबर माँगता है
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - प्रतिदिन सीमित प्रॉम्प्ट
-- [Llama 2 - 70B](https://www.llama2.ai/) - वेबसाइट पर निःशुल्क
 
 ### सशुल्क उपकरण:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - GPT-3.5 और GPT-4 के लिए ZEC / 2Zs से भुगतान, प्रति प्रॉम्प्ट कुछ सेंट
 - [Chat GPT-4](https://chat.openai.com/auth/login) - $20/माह।
 
 ## इमेज जनरेशन
@@ -62,7 +60,7 @@ X, Google, Discord, Telegram से लॉगिन
 
 ### वीडियो/ऑडियो अनुवाद उपकरण:
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) वीडियो अनुवाद, डबिंग और लिप सिंकिंग उपकरण
+- [HeyGen Labs](https://www.heygen.com/translate) वीडियो अनुवाद, डबिंग और लिप सिंकिंग उपकरण
 - [X पर Ezdubs बॉट](https://twitter.com/ezdubs_bot) वीडियो अनुवाद, डबिंग और लिप सिंकिंग उपकरण
 
 ## ऑडियो से जुड़ी चीज़ें

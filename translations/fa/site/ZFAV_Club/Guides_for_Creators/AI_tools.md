@@ -19,11 +19,9 @@
 - [Claude از Anthropic](https://claude.ai/) - ممکن است برای ثبت‌نام به VPN نیاز داشته باشید (فقط آمریکا)
 - [ChatGPT 3.5](https://chat.openai.com/) - شماره تلفن درخواست می‌کند
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - تعداد پرامپت‌ها در روز محدود است
-- [Llama 2 - 70B](https://www.llama2.ai/) - رایگان در وب‌سایت
 
 ### ابزارهای پولی:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - پرداخت با ZEC / 2Zs برای GPT-3.5 و GPT-4، چند سنت به ازای هر پرامپت
 - [Chat GPT-4](https://chat.openai.com/auth/login) - $20 در ماه.
 
 ## تولید تصویر
@@ -62,7 +60,7 @@
 
 ### ابزارهای ترجمه‌ی ویدیو/صدا:
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) ابزار ترجمه، دوبله و همگام‌سازی حرکت لب برای ویدیو
+- [HeyGen Labs](https://www.heygen.com/translate) ابزار ترجمه، دوبله و همگام‌سازی حرکت لب برای ویدیو
 - [بات Ezdubs در X](https://twitter.com/ezdubs_bot) ابزار ترجمه، دوبله و همگام‌سازی حرکت لب برای ویدیو
 
 ## موارد مربوط به صدا

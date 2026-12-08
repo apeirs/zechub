@@ -19,11 +19,9 @@
 - [Anthropic's Claude](https://claude.ai/) - может потребовать использование VPN для регистрации (только США)
 - [ChatGPT 3.5](https://chat.openai.com/) - запрашивает номер телефона
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - ограниченное количество промптов в день
-- [Llama 2 - 70B](https://www.llama2.ai/) - бесплатный на сайте
 
 ### Платные инструменты:
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - оплата ZEC / 2Zs для GPT-3.5 и GPT-4 центов за промпт
 - [Chat GPT-4](https://chat.openai.com/auth/login) - $20 в месяц.
 
 ## Генерация изображений
@@ -61,7 +59,7 @@
 
 ### Инструменты для перевода видео/аудио:
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) - инструмент для перевода и синхронизации губ видео
+- [HeyGen Labs](https://www.heygen.com/translate) - инструмент для перевода и синхронизации губ видео
 - [Ezdubs Bot на X](https://twitter.com/ezdubs_bot) - инструмент для перевода и синхронизации губ видео
 
 ## Аудио

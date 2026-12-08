@@ -19,11 +19,9 @@
 - [Anthropic's Claude](https://claude.ai/) - 登録にはVPNが必要な場合があります（米国のみ）
 - [ChatGPT 3.5](https://chat.openai.com/) - 電話番号の入力が必要です
 - [Bing Chat (GPT4)](https://www.bing.com/search?q=Bing+AI&showconv=1&FORM=hpcodx) - 1日のプロンプト数に制限があります
-- [Llama 2 - 70B](https://www.llama2.ai/) - ウェブサイトで無料です
 
 ### 有料ツール：
 
-- [Free2Z Chat2Z](https://free2z.com/ai) - ZECで支払い可能／GPT-3.5およびGPT-4は1プロンプトあたり2Zsセント
 - [Chat GPT-4](https://chat.openai.com/auth/login) - 月額$20。
 
 ## 画像生成
@@ -62,7 +60,7 @@ X、Google、Discord、Telegramでログインできます
 
 ### 動画／音声翻訳ツール：
 
-- [HeyGen Labs](https://labs.heygen.com/guest/video-translate) 動画翻訳、吹き替え、リップシンクツール
+- [HeyGen Labs](https://www.heygen.com/translate) 動画翻訳、吹き替え、リップシンクツール
 - [Ezdubs Bot on X](https://twitter.com/ezdubs_bot) 動画翻訳、吹き替え、リップシンクツール
 
 ## 音声関連
