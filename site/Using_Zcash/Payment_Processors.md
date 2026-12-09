@@ -41,7 +41,7 @@ For the most privacy and control, use **BTCPay Server**, a self-hosted **CipherP
 
 For taking payments in a shop rather than online, use **Flexa**.
 
-For a hosted gateway where transparent payments are acceptable, use **NOWPayments**. **Plisio** has suspended payments (see the dated notice in its entry below), so don't pick it for now.
+For a hosted gateway where transparent payments are acceptable, use **NOWPayments**. **Plisio** has suspended payments and its website no longer resolves (see the dated notice in its entry below), so don't pick it for now.
 
 One caveat worth repeating: a transparent-only processor publishes every payment amount and address on the blockchain. And with any hosted non-custodial processor you hand over your viewing key, so the company can see your payments even though it cannot spend them. Self-hosting is the only way to avoid that.
 
@@ -176,10 +176,10 @@ Available globally except where the law prohibits it. You do not need KYC to sta
 
 ## [Plisio](https://plisio.net/) <img src="/content-images/plisio-wordmark.png" alt="Plisio logo" class="processor-logo processor-logo-wide" />
 
-> **Payments suspended — checked 12 November 2026.** Plisio's [homepage](https://plisio.net/) says incoming and outgoing payments are temporarily suspended while restoration work is underway. Check with the provider before sending funds. Its Zcash-specific page currently returns 404; this does not establish that ZEC has been delisted. The fee, custody and address-support details below were last reviewed on 29 July 2026 and have not been reverified.
+> **Payments suspended, website offline — checked 9 December 2026.** On 12 November 2026 Plisio's [homepage](https://plisio.net/) said incoming and outgoing payments were temporarily suspended while restoration work was underway. By 9 December the plisio.net domain no longer resolved: DNS lookups through Cloudflare and Google public resolvers failed because Plisio's name servers refuse queries for it. Don't send funds, and check with the provider through another channel first. Its Zcash-specific page currently returns 404; this does not establish that ZEC has been delisted. The fee, custody and address-support details below were last reviewed on 29 July 2026 and have not been reverified.
 
 - **Support Type**: Transparent (not documented)
-- **Description**: Plisio is a cryptocurrency payment gateway that has listed Zcash support. Payment processing is currently suspended; see the dated notice above.
+- **Description**: Plisio is a cryptocurrency payment gateway that has listed Zcash support. Payment processing is currently suspended and the website is offline; see the dated notice above.
 - **URL**: [Plisio](https://plisio.net/)
 <img src="/content-images/plisio-wordmark.png" alt="Plisio logo" width="200" hidden />
 
