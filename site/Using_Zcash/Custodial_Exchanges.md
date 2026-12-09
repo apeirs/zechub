@@ -108,7 +108,7 @@ ___
 - Website: [HTX](https://www.htx.com) (formerly Huobi)
 - Pairs: ALL/ZEC
 - Supports: Transparent
-- Status: ZEC deposits and withdrawals currently suspended (per HTX public API, November 2026); spot trading still listed
+- Status: ZEC deposits and withdrawals enabled again (per HTX public API, checked 9 December 2026)
 - Deposit Time: 12 minutes
 - Ironwood: Not applicable, transparent addresses only
 ___
