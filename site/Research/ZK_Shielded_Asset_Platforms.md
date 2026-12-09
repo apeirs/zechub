@@ -58,7 +58,7 @@ For example, consider an NFT listing on Solana; its public state (e.g., price) i
 ***
 
 
-**[Ironfish Network](https://ironfish.network/)**: Ironfish encrypts every transaction, shielding your sensitive asset information from public view. With read-only view keys, you remain compliant and in control. Iron Fish is a decentralized layer 1 blockchain, proof-of-work (PoW) based, censorship-resistant, and publicly accessible blockchain project. It is designed to support strong privacy guarantees on every transaction - **Asset Swap**: Yes - [Whitepaper](https://ironfish.network/learn/whitepaper) - ![Ironfish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
+**[Ironfish Network](https://web.archive.org/web/20251205120607/https://ironfish.network/)**: Ironfish encrypts every transaction, shielding your sensitive asset information from public view. With read-only view keys, you remain compliant and in control. Iron Fish is a decentralized layer 1 blockchain, proof-of-work (PoW) based, censorship-resistant, and publicly accessible blockchain project. It is designed to support strong privacy guarantees on every transaction - **Asset Swap**: Yes - [Whitepaper](https://web.archive.org/web/20251115204624/https://ironfish.network/learn/whitepaper/introduction) - ![Ironfish.png](/content-images/kxDDjheA_400x400-2aca14fa6f.webp)
 ***
 
 
