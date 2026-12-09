@@ -84,7 +84,7 @@ Validation and indexing are different jobs.
 
 ### Zaino (what Z3 ships)
 
-Zaino reads Zebra and serves a lightwalletd-compatible gRPC API plus a JSON-RPC proxy. Zallet does **not** need the standalone Zaino container; it embeds Zaino libraries and talks to Zebra over JSON-RPC. Start standalone Zaino when you want external light wallets, explorers, or faucets:
+Zaino reads Zebra and serves a lightwalletd-compatible gRPC API plus a JSON-RPC proxy. Zallet does **not** need the standalone Zaino container. The Zallet beta.1 image that Z3 pins embeds Zaino libraries and talks to Zebra over JSON-RPC, but Zallet beta.4 removed that backend and reads Zebra's state directly. Start standalone Zaino when you want external light wallets, explorers, or faucets:
 
 ```bash
 docker compose --env-file .env.mainnet --profile indexer up -d
