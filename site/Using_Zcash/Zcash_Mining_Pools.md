@@ -58,19 +58,6 @@ Each miner sends the pool small pieces of finished work called shares. The pool 
 
 ---
 
-#### [Nanopool](https://zec.nanopool.org/)
-
-<a href="https://zec.nanopool.org/">
-    <img src="/content-images/Nanopool-e484b00998.webp" alt="Nanopool Logo" width="200" height="100"/>
-</a>
-
-- Website: [Nanopool](https://zec.nanopool.org/)
-- Private Payouts: No
-- Pool Type: Pay Per Last N 
-- Pool fee: 1%
-
----
-
 #### [Poolin](https://www.poolin.com/)
 
 <a href="https://www.poolin.com/">
@@ -169,6 +156,10 @@ Each miner sends the pool small pieces of finished work called shares. The pool 
 #### Slush Pool (Braiins Pool)
 
 Braiins Pool is not a current Zcash mining option. Its [official pool FAQ](https://academy.braiins.com/braiins-pool/faqs/pool) lists Bitcoin as the supported coin and says it has no plans to support altcoins (checked 12 November 2026).
+
+#### Nanopool
+
+Nanopool is not a current Zcash mining option. Its [homepage](https://nanopool.org/) lists Monero, Ravencoin, Conflux and Ergo pools and no ZEC pool, zec.nanopool.org shows only a maintenance notice, and its ZEC mining servers (such as zec-eu1.nanopool.org) no longer point to a pool server (checked 9 December 2026).
 
 ## Visual / Analogy
 
