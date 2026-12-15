@@ -2,7 +2,7 @@
 
 **zcash.js** (`@zcashlabs/zcash.js`) is an experimental TypeScript/JavaScript SDK released by Zcash Labs on 26 October 2026. It lets developers build wallets, light clients, dashboards, and applications that interact with the Zcash network from Node.js and the browser.
 
-> **Status**: Experimental (v0.1.1). Persistent Node wallets currently require Linux + `flock`. Complete live-browser send/receive and historical wallet-database migration are not yet fully qualified. Always check the official documentation before production use.
+> **Status**: Experimental (v2.0.0, 14 December 2026). Persistent Node wallets currently require Linux + `flock`. Complete live-browser send/receive and historical wallet-database migration are not yet fully qualified. Always check the official documentation before production use.
 
 ## What the SDK Provides
 
@@ -14,10 +14,10 @@
 
 ## Installation
 
-Use **Node.js 22.23.4** (the version pinned by the package).
+Use **Node.js 22.23.4+, 24.22.1+ or 26.12.1+**, the first versions on each line with the fix for the Brotli decoder flaw CVE-2026-111497. Older Node 22.3+ runs with a `ZCASHJS_NODE_SECURITY` warning.
 
 ```bash
-npm install @zcashlabs/zcash.js@0.1.1
+npm install @zcashlabs/zcash.js
 ```
 
 - Prefer TypeScript with ESM (`"type": "module"` in `package.json`).
@@ -65,7 +65,7 @@ try {
 | Browser         | `{ kind: 'browser-opfs', name: 'my-wallet' }`       |
 | Disposable      | `{ kind: 'memory' }`                                |
 
-**Important defaults** (as of v0.1.1):
+**Important defaults** (as of v2.0.0):
 
 - Spending and change are Ironwood-only by default
 - Fee rule: ZIP-317
@@ -88,7 +88,7 @@ See the official [Wallet walkthrough](https://zcashlabs.github.io/zcashjs/api/wa
 
 | Capability            | Node                              | Browser                          |
 |-----------------------|-----------------------------------|----------------------------------|
-| Package               | Node 22.23.4 + ESM                | Modern ESM bundler + WebAssembly |
+| Package               | Node 22.23.4+ / 24.22.1+ / 26.12.1+ + ESM | Modern ESM bundler + WebAssembly |
 | Light queries         | Native gRPC                       | gRPC-Web + CORS                  |
 | Durable storage       | Linux + `flock` only              | OPFS (secure context)            |
 | Disposable storage    | memory                            | memory                           |
@@ -97,7 +97,8 @@ Additional limitations:
 
 - Persistent Node storage is currently Linux-only
 - No managed secret vault, remote proving service, or hardware-signer integration yet
-- Storage is **not** advertised as encrypted at rest
+- Node, browser (OPFS) and React Native storage support at-rest encryption
+- Sapling proving parameters (about 51 MB) are downloaded on first use and checked against pinned hashes; Ironwood-only wallets never load them. For offline machines, install `@zcashlabs/zcash.js-sapling-params`
 - Do not open the same wallet storage from multiple processes or browser tabs concurrently
 - Always close the wallet cleanly with `await wallet.close()`
 
@@ -119,4 +120,4 @@ Additional limitations:
 
 ---
 
-*This guide is based on `@zcashlabs/zcash.js@0.1.1` (October 2026). The SDK is under active development — always prefer the official documentation for the latest API and limitations.*
+*This guide is based on `@zcashlabs/zcash.js@2.0.0` (14 December 2026). The SDK is under active development — always prefer the official documentation for the latest API and limitations.*
