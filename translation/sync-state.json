@@ -1786,14 +1786,6 @@
       "tool": "gt-static",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "fd4274d9da6248ee64200935954158b1df671b46",
-      "engine": "gt",
-      "mode": "seed",
-      "tool": "gt-static",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
@@ -1889,16 +1881,6 @@
       "mode": "full",
       "tool": "gt-static+handfix",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:e25a2871a4285fe90afaad8b14b5bac473d27b1f10db7741a9e5919e08e616b8",
-      "src_commit": "4278910bf8dd3f4ccc522204674bebe2839d960b",
-      "engine": "gt",
-      "mode": "full",
-      "tool": "gt-static+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -3995,14 +3977,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "b6d3cfdaee69c548b1cfb85540897630b31f84a0",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "b6d3cfdaee69c548b1cfb85540897630b31f84a0",
@@ -4098,16 +4072,6 @@
       "mode": "diff",
       "tool": "codex/gpt-6-luna",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -6258,14 +6222,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "fd4274d9da6248ee64200935954158b1df671b46",
-      "engine": "llm",
-      "mode": "seed",
-      "tool": "gpt-5.4",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
@@ -6361,16 +6317,6 @@
       "mode": "diff",
       "tool": "codex/gpt-6-luna",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -8521,14 +8467,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "c91be3158d602cb0006f8d79b250130c9ddbb8c6",
@@ -8624,16 +8562,6 @@
       "mode": "diff",
       "tool": "codex/gpt-6-luna",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+ee-sync2+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -10786,14 +10714,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "eaa2c902ebfcd9c6b965430907983c8fae0a0f45",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "eaa2c902ebfcd9c6b965430907983c8fae0a0f45",
@@ -10889,16 +10809,6 @@
       "mode": "diff",
       "tool": "codex/gpt-6-luna",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+merge-restore+el-sync2+el-sync3+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -12970,14 +12880,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "b93280ad2cd1f16f760f35e63397484b1f6dbad2",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "b93280ad2cd1f16f760f35e63397484b1f6dbad2",
@@ -13073,15 +12975,6 @@
       "mode": "diff",
       "tool": "codex/gpt-6-luna",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "near/gpt-6-luna",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -15233,14 +15126,6 @@
       "tool": "codex/gpt-6-luna+glossary-stage2",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "b6eb10564fb719c214b98f0b38398fa3a96ef6d1",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5+glossary-stage2",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "c908ae26f1bc3686cdc716fbe271cf6bdf535244",
@@ -15336,16 +15221,6 @@
       "mode": "full",
       "tool": "claude-opus-5-5",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+protectedterms-repair+srvbase+glossary-stage2",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -17498,14 +17373,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "d1595e89a74e837d9e6456083be68ec1e41acdd1",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "8e7e8e4c226280790c9149964be4d9ffa6ee2a17",
@@ -17601,16 +17468,6 @@
       "mode": "full",
       "tool": "claude-opus-5-5",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -19762,14 +19619,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "cfb9fc05a14af17f6dd7ccd9d6f89d59fc580c77",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-6-luna",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "cfb9fc05a14af17f6dd7ccd9d6f89d59fc580c77",
@@ -19865,16 +19714,6 @@
       "mode": "full",
       "tool": "codex/gpt-6-luna",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "61a043d11543b66a132c0ba911494c2d2b8a0d83",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-6-luna",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -22027,14 +21866,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "c1fbcc6bff534dbc1e0271f9a1a2bf91866e5e53",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "c1fbcc6bff534dbc1e0271f9a1a2bf91866e5e53",
@@ -22130,16 +21961,6 @@
       "mode": "diff",
       "tool": "codex/gpt-6-luna",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+hi-sync2+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -24293,14 +24114,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "3336a9152b64b4e8894a412cd8de9a2263b90a77",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "google/gemma-4-26b-a4b",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
@@ -24396,16 +24209,6 @@
       "mode": "diff",
       "tool": "codex/gpt-6-luna",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+id-sync2+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -26556,14 +26359,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "0112da1d9be77d4b6aff8f61412c466c7f6894d6",
@@ -26659,16 +26454,6 @@
       "mode": "diff",
       "tool": "codex/gpt-6-luna",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+ig-sync2+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -28742,14 +28527,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "fd4274d9da6248ee64200935954158b1df671b46",
-      "engine": "llm",
-      "mode": "seed",
-      "tool": "gpt-5.4+itglossary+altpass",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
@@ -28845,15 +28622,6 @@
       "mode": "full",
       "tool": "claude-opus-5-5+handfix",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "near/gpt-6-luna",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -31003,14 +30771,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "ae320f633c40c6b51f87dc1024b241a0e1e833df",
@@ -31106,16 +30866,6 @@
       "mode": "diff",
       "tool": "codex/gpt-6-luna",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+ja-sync2+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -33268,14 +33018,6 @@
       "tool": "nearai/openai/gpt-6-luna+handfix+glossary-v2",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "nearai/openai/gpt-6-luna+glossary-v2",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "87b66b99d6117f5ed8bbb4c2f8589a63cf45362e",
@@ -33371,16 +33113,6 @@
       "mode": "full",
       "tool": "nearai/openai/gpt-6-luna+glossary-v2",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+ko-sync2+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -35451,14 +35183,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "a69f0526a6a379de2cd6b13bc722ea4d91cc2ee8",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "claude-opus-5-5",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "4e2a1305e3178d31b8a3d2e1c200ccb40f7c7384",
@@ -35554,15 +35278,6 @@
       "mode": "full",
       "tool": "claude-opus-5-5",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "near/gpt-6-luna",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -37714,14 +37429,6 @@
       "tool": "codex/gpt-6-luna+codex-ru-editorial-2026-12-02+codex-ru-editorial-2026-12-03",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-6-luna",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "ddabf24971a458804447df2cf102959dbf1e00f0",
@@ -37817,16 +37524,6 @@
       "mode": "full",
       "tool": "codex/gpt-6-luna+codex-ru-editorial-2026-12-03",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "4f330419efc74032568e73e79ea0df2555e9142a",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra+codex-ru-editorial-2026-12-03+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -39979,14 +39676,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "9dbb4fcc0af8ed485eed72ec4f0257473436345a",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "9dbb4fcc0af8ed485eed72ec4f0257473436345a",
@@ -40082,16 +39771,6 @@
       "mode": "diff",
       "tool": "codex/gpt-6-luna",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -42244,14 +41923,6 @@
       "tool": "hermes/openai-codex/gpt-5.6-luna+handfix",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "6d291adb9b7f062648847bf5d71d95a41720955b",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "openai/gpt-6-luna+handfix",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
@@ -42347,16 +42018,6 @@
       "mode": "full",
       "tool": "openai/gpt-6-luna",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -44510,14 +44171,6 @@
       "tool": "codex/gpt-6-luna+ukregen",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "fd4274d9da6248ee64200935954158b1df671b46",
-      "engine": "llm",
-      "mode": "seed",
-      "tool": "gpt-5.4+ukregen",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
@@ -44613,16 +44266,6 @@
       "mode": "diff",
       "tool": "codex/gpt-6-luna+ukregen",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+ukregen+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -46774,14 +46417,6 @@
       "tool": "codex/gpt-5.6-terra",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "fd4274d9da6248ee64200935954158b1df671b46",
-      "engine": "nllb",
-      "mode": "seed",
-      "tool": "nllb-200-3.3B",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "7f2ae6404e4de308386122dcfd0ef3c1d490735a",
@@ -46877,16 +46512,6 @@
       "mode": "diff",
       "tool": "codex/gpt-5.6-terra",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "56ef5829e705896cc7d8e91630b5daa1b556e048",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+linkrepair+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",
@@ -49040,14 +48665,6 @@
       "tool": "codex/gpt-6-luna",
       "edited": false
     },
-    "guides/Free2Z_Livestreaming.md": {
-      "src": "sha256:772a6d4055dfcb46360aa8f512d6fc38731e22c43322266e1ab1765d4b8b49c2",
-      "src_commit": "bb47d6d60a303b4718f16c94989a58c641817e1f",
-      "engine": "llm",
-      "mode": "full",
-      "tool": "codex/gpt-5.6-terra",
-      "edited": false
-    },
     "guides/Free2z_Live.md": {
       "src": "sha256:5f2e6224d7a594e54889858cdd7d0acf79f764337872f6507f18256ef2965f76",
       "src_commit": "bb47d6d60a303b4718f16c94989a58c641817e1f",
@@ -49143,16 +48760,6 @@
       "mode": "full",
       "tool": "codex/gpt-6-luna",
       "edited": false
-    },
-    "guides/Raspberry_pi_4_Zebra_Node.md": {
-      "src": "sha256:822f85096149b0bd6932c3ad59a0c88a6b9eb63b1b9923d2da25e4e9aee92456",
-      "src_commit": "58f8192c9d346559eb49086084c99b70e9822d38",
-      "engine": "llm",
-      "mode": "diff",
-      "tool": "codex/gpt-5.6-terra+srvbase",
-      "edited": false,
-      "served_hash": "sha256:1862144dfa7f7c2f94ff311489cf7721f88c2ee91869ee36882aa3f1c402301b",
-      "served_slug": "guides/raspberry-pi-4-zebra-node"
     },
     "guides/ShapeShift_Zcash.md": {
       "src": "sha256:f91092f17becc557e573d49e97fcc34693ab78895b5175c2f080f00e9971764a",

@@ -215,7 +215,6 @@ guides/BTCPayServer_Zcash_Plugin.md
 guides/Blockchain_Explorers.md
 guides/Brave_Wallet_Guide.md
 guides/Crosslink_Feature_Net.md
-guides/Free2Z_Livestreaming.md
 guides/Free2z_Live.md
 guides/Hardened_Zebrad.md
 guides/Keystone_Zashi.md
@@ -227,7 +226,6 @@ guides/My_First_Zcash_Workbook.md
 guides/Nym_VPN.md
 guides/Raspberry_Pi_4_Full_Node.md
 guides/Raspberry_pi5_Zebra_Lightwalletd_Zingo.md
-guides/Raspberry_pi_4_Zebra_Node.md
 guides/ShapeShift_Zcash.md
 guides/Thus_Spoke_Zakura_Akash.md
 guides/Thus_Spoke_Zakura_Local.md
