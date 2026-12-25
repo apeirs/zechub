@@ -430,16 +430,22 @@ zallet rpc z_recoveraccounts '[{"name":"...","seedfp":"...","zip32_account_index
 ### z_sendmany
 
 ```bash
-zallet rpc z_sendmany '"<fromaddress>"' '[{"address":"...","amount":1.23,"memo":"..."}]' [<minconf>] [null] ['"<privacy_policy>"']
+zallet rpc z_sendmany '"<fromaddress>"' '[{"address":"...","amount":1.23,"memo":"<memo_hex>"}]' [<minconf>] [null] ['"<privacy_policy>"']
 ```
 
 | Parameter        | Type            | Required | Default         | Description                                      |
 |------------------|-----------------|----------|-----------------|--------------------------------------------------|
 | fromaddress      | string          | yes      |                 | Source address or `"ANY_TADDR"`                  |
-| amounts          | array of object | yes      |                 | Recipients (`address`, `amount`, optional `memo`)|
+| amounts          | array of object | yes      |                 | Recipients (`address`, `amount`, optional hex-encoded `memo`) |
 | minconf          | number          | no       |                 | Minimum confirmations                            |
 | fee              | null            | no       |                 | Must be `null` (ZIP-317 only)                    |
 | privacy_policy   | string          | no       | `"FullPrivacy"` | Privacy policy string                            |
+
+The memo must be hex, at most 512 bytes once decoded, and only shielded recipients can have one. To turn text into hex:
+
+```bash
+printf '%s' 'Thanks for lunch' | xxd -p | tr -d '\n'
+```
 
 ---
 
