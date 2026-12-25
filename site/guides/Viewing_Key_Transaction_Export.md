@@ -10,6 +10,8 @@ You don't need your seed phrase to get the full picture. A unified full viewing 
 
 Tested in September 2026 with Zkool 6.30.0 and zingo-cli from zingolib 6.0.0. Both predate NU7, so in November 2026 the steps were moved to Zkool 6.37.0 and zingolib 8.0.0. [Zkool 6.35.0](https://github.com/hhanh00/zkool2/pull/1388) is the first Zkool release built with the NU7 Mainnet activation height, and zingolib 8.0.0 is the release that adds NU7 Mainnet support.
 
+NU8 activated on 17 December 2026 at block 3,685,000. Older builds can't read transactions mined since then, because those carry a new consensus branch ID. For Zkool that means 6.40.1 or newer (this guide uses 6.41.0). No stable zingolib release supports NU8 yet, so use Option 1 for now.
+
 ## Before you start
 
 You need two things:
@@ -38,7 +40,7 @@ A viewing key can't spend, but it shows your whole history to whoever holds it.
 docker run -d --name zkool-export \
   -p 127.0.0.1:8000:8000 \
   -v zkool-export:/data \
-  hhanh00/zkool-graphql:6.37.0 \
+  hhanh00/zkool-graphql:6.41.0 \
   --db-path /data/zkool.db \
   --bind-address 0.0.0.0 \
   --allow-unauthenticated \
@@ -111,7 +113,7 @@ jq -n --rawfile q history.graphql '{query: $q}' |
     -H 'content-type: application/json' --data-binary @- > history.json
 ```
 
-Every transaction should show a fee above 0, mining rewards aside. If one shows `"fee": "0"` and no memo, its details didn't download. Zkool fetches the full transactions one at a time after the scan, and one failure quietly stops the rest. To list any affected:
+Every transaction should show a fee above 0, mining rewards aside. If one shows `"fee": "0"` and no memo, its details didn't download. Zkool fetches the full transactions one at a time after the scan and skips any that fail. Zkool 6.39.0 and older fail on every transaction from block 3,685,000 on. To list any affected:
 
 ```bash
 jq -r '.data.transactionsByAccount[] | select(.fee == "0") | .txid' history.json
@@ -146,7 +148,9 @@ The Zkool app also has Export Transactions, Memos and Notes in the account menu,
 
 ## Option 2: zingo-cli
 
-zingo-cli is Zingo's command-line wallet. There are no prebuilt downloads, so you build it with Rust. Use zingolib 8.0.0 or newer: it's the first release that knows NU7's Mainnet activation height (3,543,405), per its [release notes](https://github.com/zingolabs/zingolib/releases/tag/zingolib_v8.0.0). Builds from older tags such as 6.0.0 don't.
+zingo-cli is Zingo's command-line wallet. There are no prebuilt downloads, so you build it with Rust. Use zingolib 8.0.0: it's the first release that knows NU7's Mainnet activation height (3,543,405), per its [release notes](https://github.com/zingolabs/zingolib/releases/tag/zingolib_v8.0.0). Builds from older tags such as 6.0.0 don't.
+
+**Not usable since NU8.** zingolib 8.0.0 can't read transactions from block 3,685,000 on. A sync stops with an error as soon as it has to read one, whether it's yours or one waiting in the mempool. NU8 support is in [9.0.0-rc.0](https://github.com/zingolabs/zingolib/releases/tag/zingolib_v9.0.0-rc.0), a pre-release that names the program `zingolib-cli`, so the commands below don't match it. Until 9.0.0 is out, use Option 1.
 
 The build uses [cargo-make](https://github.com/sagiegurari/cargo-make) (`cargo install cargo-make`). On Ubuntu you also need `sudo apt install build-essential gcc libsqlite3-dev`.
 
