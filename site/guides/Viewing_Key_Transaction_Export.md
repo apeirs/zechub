@@ -6,7 +6,7 @@
 
 Most wallet exports are thin. ZODL's tax export, for example, gives you dates, amounts and fees for the previous calendar year, but no transaction IDs, no memos and no addresses. That isn't enough for bookkeeping, for checking a wallet migration, or for working out what happened to a payment.
 
-You don't need your seed phrase to get the full picture. A unified full viewing key (UFVK, starting `uview1`) can see every incoming and outgoing transaction in an account, and two tools can turn that into a file you keep: the Zkool GraphQL server and zingo-cli. This guide collects the approaches from [this forum thread](https://forum.zcashcommunity.com/t/exporting-transaction-history-to-json-csv-from-ufvk-seed/54662) and updates them for current releases.
+You don't need your seed phrase to get the full picture. A unified full viewing key (UFVK, starting `uview1`) can see an account's incoming and outgoing transactions, with the [exceptions below](#what-a-viewing-key-cant-tell-you), and two tools can turn that into a file you keep: the Zkool GraphQL server and zingo-cli. This guide collects the approaches from [this forum thread](https://forum.zcashcommunity.com/t/exporting-transaction-history-to-json-csv-from-ufvk-seed/54662) and updates them for current releases.
 
 Tested in September 2026 with Zkool 6.30.0 and zingo-cli from zingolib 6.0.0. Both predate NU7, so in November 2026 the steps were moved to Zkool 6.37.0 and zingolib 8.0.0. [Zkool 6.35.0](https://github.com/hhanh00/zkool2/pull/1388) is the first Zkool release built with the NU7 Mainnet activation height, and zingolib 8.0.0 is the release that adds NU7 Mainnet support.
 
@@ -208,6 +208,7 @@ dismad's [zingoHelper](https://github.com/dismad/zingoHelper) has an `exportToJS
 
 - **Prices.** Neither tool records a ZEC price at the time of each transaction. Add fiat values yourself.
 - **Transparent history, if the key doesn't include it.** The transparent part of a UFVK is optional under [ZIP 316](https://zips.z.cash/zip-0316). With zingo-cli, `$Z --offline parse_viewkey uview1...` shows which pools a key covers.
+- **Payments to post-quantum addresses.** NU8 added these transparent addresses. A `uview1` key can't include them ([ZIP 316](https://zips.z.cash/zip-0316)), and Zkool 6.41.0 only finds them for accounts that have a seed.
 - **Who paid you.** Shielded payments don't carry the sender's address. Unless the sender put one in the memo, it isn't anywhere.
 - **Some outgoing details.** Destination address, amount and memo for shielded sends are recovered by decrypting with the key. A wallet can build a transaction so that isn't possible, though most don't.
 
