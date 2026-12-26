@@ -15,7 +15,7 @@ Zallet is currently in **beta**. It has not been fully reviewed. Breaking change
 - Zallet is a **full-node RPC wallet**, not a mobile light wallet and not a consensus node.
 - It replaces the wallet half of `zcashd`. The node half is [Zebra](Zebra_Full_Node.md) or [Zakura](Zakura_Node.md).
 - Written in **Rust**, dual-licensed MIT / Apache-2.0, maintained in [zcash/zallet](https://github.com/zcash/zallet).
-- Latest published release: **v0.1.0-beta.4** (2 November 2026). It follows [NU7](NU7.md) and needs `zebrad` **7.0.0 or later**.
+- Latest published release: **v0.1.0-beta.5** (17 December 2026). It follows [NU7](NU7.md) and [NU8](NU8.md), and needs `zebrad` **8.0.0 or later**.
 - Reads chain data through one backend, **zebra**: `ReadStateService` against the state directory of a `zebrad` on the same host, plus Zebra's JSON-RPC. The Zaino backend was removed in v0.1.0-beta.4.
 - Exposes a **zcashd-compatible JSON-RPC** subset. Some methods changed; some were omitted on purpose.
 - Key material is always encrypted with **age**. Transaction history, addresses, and viewing keys sit in the clear in `wallet.db`.
@@ -76,7 +76,7 @@ zallet-zebra      zebra-state backend (ReadStateService + Zebra JSON-RPC)
 
 Both binaries open the same `wallet.db`. Up to v0.1.0-beta.3 there was also a `zallet-zaino` backend. If your `zallet.toml` says `backend = "zaino"`, change it to `backend = "zebra"`. The wallet database needs no migration, and the old `zaino` folder in the data directory can be deleted.
 
-The zebra backend reads `zebrad`'s state database directly, so it needs a `zebrad` built with the `indexer` feature and its state directory **on the same host**. A Zallet in one container talking to a `zebrad` in another over the network has no supported setup until a network-only backend lands ([zallet#900](https://github.com/zcash/zallet/pull/900)).
+The zebra backend reads `zebrad`'s state database directly, so `zebrad`'s state directory must be **on the same host**. Build `zebrad` with the `indexer` feature, which the release binaries leave out. Without it Zallet still starts and shows no error, but it can't look up which transaction spent a transparent output, so your transparent balance or history may be wrong ([build command and known issues](https://zebra.zfnd.org/user/zallet.html)). A Zallet in one container talking to a `zebrad` in another over the network has no supported setup until a network-only backend lands ([zallet#900](https://github.com/zcash/zallet/pull/900)).
 
 Typical deployment:
 
@@ -165,7 +165,7 @@ zallet -d /path/to/zallet/datadir confirm-backup
 zallet -d /path/to/zallet/datadir start
 ```
 
-Point `[indexer]` at the local `zebrad` JSON-RPC endpoint with `validator_address`. It is required and does not default to localhost. The zebra backend also needs `[indexer.read_state_service]` and a `zebrad` 7.0.0 or later, built with the `indexer` feature, whose state directory is on the same host, so Zallet can read chain state directly. `indexer.db_path` only configured the removed Zaino backend: it is now ignored with a warning.
+Point `[indexer]` at the local `zebrad` JSON-RPC endpoint with `validator_address`. It is required and does not default to localhost. The zebra backend also needs `[indexer.read_state_service]` and a `zebrad` 8.0.0 or later, built with the `indexer` feature, whose state directory is on the same host, so Zallet can read chain state directly. `indexer.db_path` only configured the removed Zaino backend: it is now ignored with a warning.
 
 Reproducible images can be built with [StageX](https://codeberg.org/stagex/stagex/) (Docker 25+, containerd image store, GNU Make).
 
@@ -173,16 +173,30 @@ Reproducible images can be built with [StageX](https://codeberg.org/stagex/stage
 
 ## Migrating from zcashd
 
-Keep the old `zcashd` datadir until you have confirmed balances and a tested restore.
+Keep `wallet.dat` for good, even after your balances look right.
+
+> **Sapling funds can be missing from your balance.** In v0.1.0-beta.5, funds on Sapling addresses made with `z_getnewaddress`, or imported with `z_importkey` or `z_importviewingkey`, show in no balance after the migration, and the migration doesn't report it ([zallet#838](https://github.com/zcash/zallet/issues/838)). The fix is on the main branch but, as of 26 December 2026, not in a release. Spending those funds from Zallet is not supported yet ([zallet#582](https://github.com/zcash/zallet/issues/582)).
+
+Let `zebrad` sync to the chain tip first and keep it running. While Zallet is in beta, both migration commands refuse to run without the long flag.
 
 ```bash
-zallet init-wallet-encryption
+mkdir -p /path/to/zallet/datadir
 zallet migrate-zcash-conf --zcashd-datadir /path/to/zcashd/datadir \
-  -o /path/to/zallet/datadir/zallet.toml
-zallet migrate-zcashd-wallet --zcashd-datadir /path/to/zcashd/datadir
+  -o /path/to/zallet/datadir/zallet.toml \
+  --this-is-beta-code-and-you-will-need-to-redo-the-migration-later
 ```
 
-`migrate-zcashd-wallet` is only in builds with the `zcashd-import` feature. Reading `wallet.dat` needs `db_dump` from **Berkeley DB 6.2**, the version `zcashd` used.
+The new `zallet.toml` leaves `[indexer]` empty. Before you go on, set `validator_address`, `validator_cookie_path` and `[indexer.read_state_service]` in it. Without them, the import or the later `zallet start` fails.
+
+```bash
+zallet -d /path/to/zallet/datadir generate-encryption-identity
+zallet -d /path/to/zallet/datadir init-wallet-encryption
+zallet -d /path/to/zallet/datadir migrate-zcashd-wallet \
+  --zcashd-datadir /path/to/zcashd/datadir \
+  --this-is-beta-code-and-you-will-need-to-redo-the-migration-later
+```
+
+`migrate-zcashd-wallet` is only in builds with the `zcashd-import` feature. Reading `wallet.dat` needs `db_dump` from **Berkeley DB 6.2**, the version `zcashd` used, on your `PATH`. The beta.5 Linux archive does not include it. Building Zallet from source with that feature builds a copy; keep the build directory, because Zallet runs it from there.
 
 Step-by-step operator notes: [Migration Guide: zcashd to Zebrad/Zallet](/guides/migration-guide-zcashd-to-zebrad-zallet).
 
@@ -217,7 +231,7 @@ Zallet and **zecd** can both sit in front of Zebra. Pick Zallet when you need th
 
 - [The Zallet Book](https://zcash.github.io/zallet/)
 - [zcash/zallet on GitHub](https://github.com/zcash/zallet)
-- [Releases](https://github.com/zcash/zallet/releases) · [v0.1.0-beta.4 changelog](https://github.com/zcash/zallet/blob/v0.1.0-beta.4/CHANGELOG.md)
+- [Releases](https://github.com/zcash/zallet/releases) · [v0.1.0-beta.5 changelog](https://github.com/zcash/zallet/blob/v0.1.0-beta.5/CHANGELOG.md)
 - [JSON-RPC altered semantics](https://zcash.github.io/zallet/zcashd/json_rpc.html)
 - [ZecHub migration guide](/guides/migration-guide-zcashd-to-zebrad-zallet)
 - [ZecHub Raspberry Pi guide (Zebra + Zallet)](/guides/raspberry-pi-4-full-node)
