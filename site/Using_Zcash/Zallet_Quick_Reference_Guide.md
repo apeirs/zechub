@@ -35,7 +35,7 @@ zallet rpc help '"<command>"'
 
 ## Common Mistakes
 
-- **Dropping the inner quotes on string arguments.** `zallet rpc validateaddress u1abc...` fails, because the address has to arrive as JSON. It needs to be written `'"u1abc..."'`.
+- **Dropping the inner quotes on string arguments.** Before 0.1.0-beta.5, `zallet rpc validateaddress u1abc...` fails, because the address has to arrive as JSON. `'"u1abc..."'` works in every release.
 - **Assuming every  RPC exists here.** Porting is still in progress. Some methods behave identically, some need different usage, and some will not be carried over at all.
 - **Treating this page as authoritative over your binary.** Zallet is in beta and moves quickly. When a command here does not work, check `zallet rpc help` before assuming something is broken.
 - **Expecting Zallet to be a node.** It is the wallet half of the pair. Zebra runs the node, and Zallet talks to it.
