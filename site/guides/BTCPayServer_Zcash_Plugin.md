@@ -85,7 +85,7 @@ This example enables ZEC. To accept Bitcoin too, run `export BTCPAYGEN_CRYPTO2="
 
 Use the **official `btcpayserver/btcpayserver-docker` repository**. Its current [Zcash fragment](https://github.com/btcpayserver/btcpayserver-docker/blob/master/docker-compose-generator/docker-fragments/zcash.yml) runs Zkool GraphQL. Older instructions that use the `btcpay-zcash` fork's `feat/zec` branch describe the previous wallet backend.
 
-> **Check the Zkool version before you take payments.** As of 26 December 2026 the official fragment pins `hhanh00/zkool-graphql:6.37.0`, which predates NU8 (block 3,685,000, 17 December 2026). The wallet keeps running but can miss payments made after that block ([plugin issue #27](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/issues/27)). Until the official fragment moves to 6.40.1 or later, use [your own copy with 6.41.0](#use-a-newer-zkool-image).
+> **Check the Zkool version before you take payments.** As of 26 December 2026 the official fragment pins `hhanh00/zkool-graphql:6.37.0`, which predates NU8 (block 3,685,000, 17 December 2026). The wallet keeps running but can miss payments made after that block ([plugin issue #27](https://github.com/btcpay-zcash/btcpayserver-zcash-plugin/issues/27)). Until the official fragment moves to 6.40.1 or later, use [your own copy with 6.42.0](#use-a-newer-zkool-image).
 
 Open your HTTPS address and register the first account promptly; it becomes the server administrator. Create a store, then open **Plugins → Plugin Directory** and install **Zcash**. Confirm that the selected package is **2.0.0**, as listed in the [plugin directory entry](https://plugin-builder.btcpayserver.org/public/plugins/zcash-plugin), and restart BTCPay when prompted. Check the result under **Plugins → Installed Plugins**.
 
@@ -118,12 +118,12 @@ Make a custom copy of the fragment with the newer image. If you already have a `
 cd ~/BTCPayServer/btcpayserver-docker
 cp docker-compose-generator/docker-fragments/zcash.yml \
    docker-compose-generator/docker-fragments/zcash-external.custom.yml
-sed -i 's#hhanh00/zkool-graphql:6.37.0#hhanh00/zkool-graphql:6.41.0#' \
+sed -i 's#hhanh00/zkool-graphql:6.37.0#hhanh00/zkool-graphql:6.42.0#' \
    docker-compose-generator/docker-fragments/zcash-external.custom.yml
 grep zkool-graphql docker-compose-generator/docker-fragments/zcash-external.custom.yml
 ```
 
-The `grep` line should show `6.41.0`. Then select the copy:
+The `grep` line should show `6.42.0`. Then select the copy:
 
 ```bash
 export BTCPAYGEN_EXCLUDE_FRAGMENTS="zcash;zcash-fullnode"
@@ -133,11 +133,11 @@ export BTCPAYGEN_ADDITIONAL_FRAGMENTS="zcash-external.custom"
 
 If you already use other optional fragments, keep them in both lists.
 
-Plugin 2.0.0 is tested upstream with Zkool 6.37.0. The calls it makes are unchanged in the 6.41.0 source, but [test a payment](#testing-a-payment) yourself before you reopen checkout.
+Plugin 2.0.0 is tested upstream with Zkool 6.37.0. In a test with an empty wallet, BTCPay kept the account and created new invoices with 6.42.0. No payment was tested, so [test a payment](#testing-a-payment) yourself before you reopen checkout.
 
 Let the wallet sync, then check ZEC invoices created since 17 December. In tests with Zkool on its own, 6.41.0 found the missed payments in the existing wallet data. Don't assume BTCPay will settle an invoice that has already expired: compare those orders with the receiving wallet by hand.
 
-The copy stays on 6.41.0 until you edit it; `btcpay-update.sh` doesn't change it. If you use your own endpoint, keep the copy and update its image yourself. Otherwise, once the official fragment has 6.41.0 or later, go back to it. If you use no other optional fragments, run this in the same directory:
+The copy stays on 6.42.0 until you edit it; `btcpay-update.sh` doesn't change it. If you use your own endpoint, keep the copy and update its image yourself. Otherwise, once the official fragment has 6.42.0 or later, go back to it. If you use no other optional fragments, run this in the same directory:
 
 ```bash
 export BTCPAYGEN_EXCLUDE_FRAGMENTS=""
