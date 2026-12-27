@@ -169,7 +169,7 @@ Since the Ironwood (NU6.3) upgrade activated on 28 July 2026, the Orchard pool i
 
 If your recovered funds are in Orchard, move them to Ironwood using a **current wallet's built-in migration flow**. Orchard is exit-only after NU6.3.
 
-Zkool 6.41.0 is current as of December 26, 2026 and supports Ironwood. Use [6.40.1](https://github.com/hhanh00/zkool2/releases/tag/zkool-v6.40.1) or later: earlier builds don't know NU8 (block 3,685,000, December 17, 2026), so the network rejects the transactions they build. Its migration design is privacy-focused but is not the same thing as claiming ZIP 318 conformance. Other current wallets may use ZIP 318-style staged migration. Follow the installed wallet's current migration screen and release notes rather than inventing a manual amount or schedule.
+Zkool 6.42.0 is current as of December 27, 2026 and supports Ironwood. Use [6.40.1](https://github.com/hhanh00/zkool2/releases/tag/zkool-v6.40.1) or later: earlier builds don't know NU8 (block 3,685,000, December 17, 2026), so the network rejects the transactions they build. Its migration design is privacy-focused but is not the same thing as claiming ZIP 318 conformance. Other current wallets may use ZIP 318-style staged migration. Follow the installed wallet's current migration screen and release notes rather than inventing a manual amount or schedule.
 
 A staged migration can use multiple transactions, so the total fee can be higher than a one-shot transfer.
 
