@@ -4,7 +4,7 @@ usage: mock.py COOKIE_FILE LOG_FILE
 Port 8232: JSON-RPC. The password is made up at each start and written to COOKIE_FILE as "__cookie__:<44 characters>".
 Port 8299: /rotate writes a new password (like a restart), /finality/before and /finality/after pick a reply, /quit ends.
 """
-import base64, hashlib, json, os, sys, threading, time
+import base64, hashlib, json, os, socketserver, sys, threading, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -131,6 +131,13 @@ class Control(BaseHTTPRequestHandler):
             os._exit(0)
 
 
+class Server(ThreadingHTTPServer):
+    def server_bind(self):  # without the slow host name lookup that HTTPServer does here on a Mac
+        socketserver.TCPServer.server_bind(self)
+        self.server_name, self.server_port = self.server_address[:2]
+
+
+rpc = Server(("127.0.0.1", 8232), Rpc)
 new_cookie()
-threading.Thread(target=ThreadingHTTPServer(("127.0.0.1", 8299), Control).serve_forever, daemon=True).start()
-ThreadingHTTPServer(("127.0.0.1", 8232), Rpc).serve_forever()
+threading.Thread(target=Server(("127.0.0.1", 8299), Control).serve_forever, daemon=True).start()
+rpc.serve_forever()

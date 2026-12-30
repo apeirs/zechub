@@ -29,8 +29,9 @@ print; cat $T/mac.sh
 head_ 'curl before the app has run'
 source $T/mac.sh < /dev/null 2>&1; print "exit $?"
 
-STAKE_WAIT=250 python3 $C/mock.py ~/Library/Caches/zebra/.cookie $T/log.txt & 
+STAKE_WAIT=5 python3 $C/mock.py ~/Library/Caches/zebra/.cookie $T/log.txt & 
 for i in {1..40}; do [[ -s ~/Library/Caches/zebra/.cookie ]] && break; sleep 0.5; done; sleep 1
+nc -z 127.0.0.1 8232 && print 'server is up' || { print 'SERVER NOT UP'; exit 1 }
 head_ 'curl with the macOS path'
 source $T/mac.sh > $T/out.txt 2>$T/err.txt; print "exit $?"; cat $T/out.txt; print; cmp_ 429 --start
 for p in getblockcount:202 wallet_spendable_funds:291 wallet_staking_positions:363; do
@@ -54,7 +55,7 @@ curl -s http://127.0.0.1:8299/rotate > /dev/null; source $T/mac.sh 2>/dev/null |
 head_ 'Variables in front of a command (the page gives this for Linux), with env in place of the program'
 ZEBRA_MINING__INTERNAL_MINER=true ZEBRA_MINING__INTERNAL_MINER_THREADS=4 env | grep ZEBRA_MINING
 
-head_ 'Stake call, answered after 250 seconds, no time limit given'
+head_ 'Stake call, answered after 5 seconds (250 in the run before), no time limit given'
 sed -e "s/get_tfl_recency_status/wallet_staking_action/" -e 's/"params": \[\]/"params": [{"CreateNewDelegationBond":{"amount_zats":1000000,"target_finalizer":"zfinv1madeup"}}]/' $T/mac.sh > $T/x.sh
 S=$SECONDS; source $T/x.sh 2>/dev/null; print; print "ended after $((SECONDS-S)) seconds"
 head_ 'What the server saw'
