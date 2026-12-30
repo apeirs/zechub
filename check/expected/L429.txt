@@ -1,0 +1,29 @@
+{
+    "jsonrpc":  "2.0",
+    "id":  1,
+    "result":  {
+                   "now_utc":  1791628531,
+                   "my_height":  8,
+                   "my_round":  0,
+                   "my_step":  0,
+                   "my_locked_round":  -1,
+                   "my_valid_round":  -1,
+                   "finalizer_statuses":  [
+                                              [
+                                                  "8239a79bc2f224f9f2a276a1050ec9945866253be7da4bdf27c4186c8e588dee",
+                                                  {
+                                                      "no_yes_votes_in_my_height":  [
+                                                                                        [
+                                                                                            0,
+                                                                                            0
+                                                                                        ],
+                                                                                        [
+                                                                                            0,
+                                                                                            0
+                                                                                        ]
+                                                                                    ],
+                                                      "highest_round_vote":  0,
+                                                      "last_seen_new_info_utc":  0,
+                                                      "last_direct_connection_utc":  null
+                                                  }
+                                              ],

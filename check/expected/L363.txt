@@ -1,0 +1,27 @@
+{
+    "jsonrpc":  "2.0",
+    "id":  1,
+    "result":  {
+                   "active":  {
+                                  "2941ef2309a4156342f285f9302ab601bd4dbd6b3a99b1ecde219207266aae8f":  [
+                                                                                                           {
+                                                                                                               "create_height":  33334,
+                                                                                                               "create_txid":  "6824b24834eb8ca13befb3a817765e512fd25132166f0b38ad096503c4fc5a35",
+                                                                                                               "initial_val":  1000000,
+                                                                                                               "latest_val":  1003451,
+                                                                                                               "pk":  "128a0ae7fef05e338d6b613939a45cb7773d8e9c98915cadef6fffa898f4e28d"
+                                                                                                           },
+                                                                                                           {
+                                                                                                               "create_height":  33348,
+                                                                                                               "create_txid":  "f4d932738ef4104b8663f21e5666e60a0236b117a7883391e9870a0029d25ba2",
+                                                                                                               "initial_val":  1000000,
+                                                                                                               "latest_val":  1003451,
+                                                                                                               "pk":  "f113e0c15eaf6e89621314d88ed15d9fb035a5afeee4606af7173f9d60c48c0c"
+                                                                                                           }
+                                                                                                       ]
+                              },
+                   "withdrawable":  [
+
+                                    ]
+               }
+}

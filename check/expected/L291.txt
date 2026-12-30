@@ -1,0 +1,12 @@
+{
+    "jsonrpc":  "2.0",
+    "id":  1,
+    "result":  {
+                   "address":  "utest1vqszm53j...mqmdj",
+                   "committed_zats":  0,
+                   "pending_zats":  0,
+                   "spendable_zats":  50000000,
+                   "tip_height":  33322,
+                   "unshielded_zats":  0
+               }
+}

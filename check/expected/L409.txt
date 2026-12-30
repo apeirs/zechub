@@ -1,0 +1,15 @@
+{
+    "jsonrpc":  "2.0",
+    "id":  1,
+    "result":  {
+                   "now_utc":  0,
+                   "my_height":  0,
+                   "my_round":  0,
+                   "my_step":  0,
+                   "my_locked_round":  0,
+                   "my_valid_round":  0,
+                   "finalizer_statuses":  [
+
+                                          ]
+               }
+}

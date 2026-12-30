@@ -1,0 +1,33 @@
+# Checks the commands of a guide on clean machines, against a local stand-in server.
+# The program the guide is about is downloaded and hashed, never started. No mining, no node, no network join.
+name: Guide commands check
+on:
+  push:
+    branches: [crosslink-guide-windows-check]
+permissions:
+  contents: read
+jobs:
+  windows-powershell-5:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - shell: powershell
+        run: . .\check\session.ps1
+  windows-powershell-7:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - shell: pwsh
+        run: . .\check\session.ps1
+  macos:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with: { persist-credentials: false }
+      - shell: zsh {0}
+        run: source check/session.zsh

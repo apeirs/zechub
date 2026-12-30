@@ -1,0 +1,1 @@
+$env:ZEBRA_MINING__INTERNAL_MINER = "true"

@@ -1,0 +1,104 @@
+{
+ "getblockcount": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": 36490
+ },
+ "requestfaucetdonation": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+   "amount": 50000000
+  }
+ },
+ "wallet_spendable_funds": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+   "address": "utest1vqszm53j...mqmdj",
+   "committed_zats": 0,
+   "pending_zats": 0,
+   "spendable_zats": 50000000,
+   "tip_height": 33322,
+   "unshielded_zats": 0
+  }
+ },
+ "wallet_staking_positions": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+   "active": {
+    "2941ef2309a4156342f285f9302ab601bd4dbd6b3a99b1ecde219207266aae8f": [
+     {
+      "create_height": 33334,
+      "create_txid": "6824b24834eb8ca13befb3a817765e512fd25132166f0b38ad096503c4fc5a35",
+      "initial_val": 1000000,
+      "latest_val": 1003451,
+      "pk": "128a0ae7fef05e338d6b613939a45cb7773d8e9c98915cadef6fffa898f4e28d"
+     },
+     {
+      "create_height": 33348,
+      "create_txid": "f4d932738ef4104b8663f21e5666e60a0236b117a7883391e9870a0029d25ba2",
+      "initial_val": 1000000,
+      "latest_val": 1003451,
+      "pk": "f113e0c15eaf6e89621314d88ed15d9fb035a5afeee4606af7173f9d60c48c0c"
+     }
+    ]
+   },
+   "withdrawable": []
+  }
+ },
+ "get_tfl_recency_status": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+   "now_utc": 1791628531,
+   "my_height": 8,
+   "my_round": 0,
+   "my_step": 0,
+   "my_locked_round": -1,
+   "my_valid_round": -1,
+   "finalizer_statuses": [
+    [
+     "8239a79bc2f224f9f2a276a1050ec9945866253be7da4bdf27c4186c8e588dee",
+     {
+      "no_yes_votes_in_my_height": [
+       [
+        0,
+        0
+       ],
+       [
+        0,
+        0
+       ]
+      ],
+      "highest_round_vote": 0,
+      "last_seen_new_info_utc": 0,
+      "last_direct_connection_utc": null
+     }
+    ]
+   ]
+  }
+ },
+ "get_tfl_recency_status.before": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "result": {
+   "now_utc": 0,
+   "my_height": 0,
+   "my_round": 0,
+   "my_step": 0,
+   "my_locked_round": 0,
+   "my_valid_round": 0,
+   "finalizer_statuses": []
+  }
+ },
+ "unknown": {
+  "jsonrpc": "2.0",
+  "id": 1,
+  "error": {
+   "code": -32601,
+   "message": "Method not found"
+  }
+ }
+}
