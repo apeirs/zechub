@@ -26,7 +26,7 @@ jobs:
       - shell: pwsh
         run: . .\check\session.ps1
   macos:
-    strategy: { fail-fast: false, matrix: { machine: [macos-14, macos-26] } }
+    strategy: { fail-fast: false, matrix: { machine: [macos-15-intel] } }
     runs-on: ${{ matrix.machine }}
     timeout-minutes: 15
     steps:
